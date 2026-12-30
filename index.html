@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Amo Esse Doce | Doces finos em Jaraguá do Sul</title>
+<meta name="description" content="Doces finos, tortinhas, copinhos e mesa de doces. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cho:#2a1218;--sal:#e9806a;--cre:#f7eee6;--ros:#f3d5cc;--our:#c9a15a;--tx:#2a1218;--f:'Libre Caslon Display',serif;--b:'Outfit',sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:var(--b);background:var(--cre);color:var(--tx);line-height:1.55;font-size:17px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--f);font-weight:400;line-height:1.02}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.sec{padding:72px 0}
+.k{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#a8432f;margin-bottom:14px}
+.dk .k{color:var(--sal)}
+.dk{background:var(--cho);color:var(--cre)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--sal);color:var(--cho);font-weight:600;text-decoration:none;border-radius:4px}
+.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}
+/* menu */
+.bar{position:sticky;top:0;z-index:20;background:var(--cho);color:var(--cre)}
+.bar .w{display:flex;justify-content:space-between;align-items:center;min-height:60px}
+.bar b{font-family:var(--f);font-weight:400;font-size:1.3rem}
+.bar a.btn{min-height:40px;padding:0 18px;font-size:.92rem}
+/* topo */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--cho);color:var(--cre)}
+.hero .ph{aspect-ratio:4/3}.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:44px 20px 56px}
+.hero h1{font-size:clamp(2.7rem,12vw,4.6rem);margin-bottom:18px}
+.hero h1 em{color:var(--sal);font-style:italic}
+.hero p{max-width:30em;opacity:.9;margin-bottom:26px;font-size:1.05rem}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+.nota{margin-top:30px;font-size:.92rem;opacity:.85;border-top:1px solid rgba(247,238,230,.25);padding-top:16px}
+.nota b{font-family:var(--f);font-weight:400;font-size:1.6rem;color:var(--our);margin-right:8px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:620px}.hero .tx{order:1;padding:80px max(20px,calc((100vw - 1120px)/2)) 80px max(20px,calc((100vw - 1120px)/2))}.hero .ph{order:2;aspect-ratio:auto}}
+/* frase */
+.fr{padding:80px 0;background:var(--sal);color:var(--cho)}
+.fr p{font-family:var(--f);font-size:clamp(1.9rem,7vw,3.4rem);line-height:1.12;max-width:20em}
+/* vitrine */
+.h2{font-size:clamp(2.2rem,8vw,3.6rem);margin-bottom:34px;max-width:14em}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:1px solid #ead9cd;display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:24px 22px 28px}
+.card .n{font-family:var(--f);color:#a8432f;font-size:1.1rem}
+.card h3{font-size:1.9rem;margin:6px 0 10px}
+.card p{margin-bottom:18px;color:#4b3a3d}
+.ln{display:inline-flex;align-items:center;min-height:48px;font-weight:600;color:#a8432f;text-decoration:none;border-bottom:2px solid var(--sal)}
+@media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.wide{grid-column:1/-1;flex-direction:row}.card.wide .pic{flex:1.2;aspect-ratio:auto;min-height:420px}.card.wide .ct{flex:1;align-self:center;padding:40px}}
+/* ocasiões */
+.oc{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border:1px solid rgba(247,238,230,.3)}
+.oc div{padding:34px 26px;border-bottom:1px solid rgba(247,238,230,.3)}
+.oc div:last-child{border-bottom:0}
+.oc h3{font-size:1.8rem;margin-bottom:10px;color:var(--ros)}
+@media(min-width:900px){.oc{grid-template-columns:repeat(3,minmax(0,1fr))}.oc div{border-bottom:0;border-right:1px solid rgba(247,238,230,.3)}.oc div:last-child{border-right:0}}
+/* a casa */
+.casa{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa .pic{aspect-ratio:4/5}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{margin-bottom:16px;max-width:32em}
+@media(min-width:900px){.casa{grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:70px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.g img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.g0,.g5{grid-column:1/-1}.g0 img,.g5 img{aspect-ratio:16/10}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.g0,.g5{grid-column:span 2}.g0 img,.g5 img{aspect-ratio:2/1}}
+/* depoimentos */
+.dp{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.dp figure{background:var(--cre);color:var(--cho);padding:30px 24px;min-width:0}
+.dp blockquote{font-family:var(--f);font-size:1.25rem;line-height:1.35;margin-bottom:18px}
+.dp figcaption{font-weight:600}.dp figcaption span{display:block;font-weight:400;font-size:.88rem;color:#6a4f4a}
+@media(min-width:900px){.dp{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+[data-pedido]{background:#fff;border:1px solid #ead9cd;padding:28px 22px;max-width:680px}
+[data-pedido] legend{font-family:var(--f);font-size:1.7rem;margin-bottom:14px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:1.5px solid #e2cfc2;background:var(--cre);border-radius:4px}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--cho);color:var(--cre);border-color:var(--cho)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--sal);outline-offset:2px}
+[data-pedido] input[type=text]{border:1.5px solid #e2cfc2;border-radius:4px;padding:0 14px;font-family:inherit;background:var(--cre);margin:6px 0 16px;display:block}
+[data-msg]{background:var(--ros);padding:14px 16px;border-radius:4px;margin-bottom:18px;font-size:.98rem}
+[data-pedido] .btn{width:100%}
+/* dúvidas */
+details{border-bottom:1px solid rgba(247,238,230,.3)}
+summary{font-family:var(--f);font-size:1.4rem;padding:14px 0}
+details p{padding:0 0 20px;max-width:36em;opacity:.92}
+/* horário */
+.hr{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.hr ul{list-style:none;padding:0;max-width:420px}
+.hr li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #ead9cd}
+.hr address{font-style:normal;font-size:1.15rem;margin-bottom:20px}
+@media(min-width:900px){.hr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--cho);color:var(--cre);padding:34px 0 120px;font-size:.92rem;text-align:center}
+.fx{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fx.on{transform:none}.fx .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media(min-width:900px){.fx{display:none}footer{padding-bottom:34px}}
+</style></head><body>
+<header class="bar"><div class="w"><b>Amo Esse Doce</b><a data-btn data-botao-topo class="btn" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></header>
+<section class="hero"><div class="ph"><img src="img/topo.jpg" alt="Caixa de doces finos Amo Esse Doce" fetchpriority="high"></div>
+<div class="tx"><p class="k" data-abre="0" style="color:var(--sal)">Doceria em Jaraguá do Sul</p>
+<h1 data-abre="1">Doces para <em>adoçar</em> o seu dia especial</h1>
+<p data-abre="2">Caixas de doces finos, tortinhas, copinhos e mesas de doces. Escolha, monte o pedido e fale direto no WhatsApp.</p>
+<div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="#pedido">Montar meu pedido</a><a data-btn class="btn o" href="#vitrine">Ver os doces</a></div>
+<div class="nota" data-abre="4"><b>5,0</b>nota no Google, com 138 avaliações</div></div></section>
+<section class="fr"><div class="w"><p data-palavras>Doce bonito é o que chega na mesa e todo mundo para pra olhar. Depois, prova.</p></div></section>
+<section class="sec" id="vitrine"><div class="w"><p class="k">A vitrine</p><h2 class="h2">Escolha o que vai na sua mesa</h2><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/caixa-a.jpg" alt="Caixa de doces finos" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Caixa de doces finos</h3><p>Para presentear ou para pôr na mesa: bombons e docinhos arrumados um a um, cada sabor no seu lugar.</p><a data-btn class="ln" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20saber%20da%20caixa%20de%20doces%20finos.%20Quais%20tamanhos%20tem%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bandeja.jpg" alt="Docinhos de bandeja" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Docinhos de bandeja</h3><p>Docinhos em fileira, prontos para a festa de quem gosta de servir bonito.</p><a data-btn class="ln" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20docinhos%20de%20bandeja.%20O%20que%20tem%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tortinha.jpg" alt="Tortinhas de chocolate" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Tortinhas de chocolate</h3><p>Para o convidado que não resiste a um doce de chocolate com recheio cremoso.</p><a data-btn class="ln" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20tortinhas%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/copinho.jpg" alt="Copinhos de frutas vermelhas" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Copinhos de frutas vermelhas</h3><p>Camadas cremosas com calda e morango por cima, para fechar o jantar com algo leve.</p><a data-btn class="ln" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20copinhos%20de%20frutas%20vermelhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card wide" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa de doces" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Mesa de doces</h3><p>Travessas, cúpulas e bandejas com vários sabores, montadas para o seu evento.</p><a data-btn class="ln" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20saber%20da%20mesa%20de%20doces.%20Como%20funciona%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="sec dk"><div class="w"><p class="k">Para quem pede</p><h2 class="h2">Doce para cada tipo de ocasião</h2>
+<div class="oc"><div><h3>O grande dia</h3><p>Casal que quer a mesa de doces à altura da festa e convidados que repetem o prato.</p></div><div><h3>Um presente</h3><p>Uma caixa de doces finos para dar a quem você quer agradar.</p></div><div><h3>Para os convidados</h3><p>Docinhos, tortinhas e copinhos para servir bonito e sem correria.</p></div></div></div></section>
+<section class="sec"><div class="w casa"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Mesa de doces montada para evento" loading="lazy"></div></div>
+<div><p class="k">A casa</p><h2 class="h2">Capricho em cada detalhe</h2><p>A Amo Esse Doce fica na Ilha da Figueira, em Jaraguá do Sul. É onde nascem os docinhos, as tortinhas e as mesas que aparecem nas fotos desta página.</p><p>Os clientes repetem a mesma palavra nas avaliações: carinho. Ele aparece no sabor e no jeito de arrumar cada doce.</p><a data-btn class="btn" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20pedido." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><p class="k">Galeria</p><h2 class="h2">Mais um pouco da casa</h2><div class="gal"><div class="g g0"><img src="img/topo.jpg" alt="Doce da Amo Esse Doce" loading="lazy"></div><div class="g g1"><img src="img/mesa-b.jpg" alt="Doce da Amo Esse Doce" loading="lazy"></div><div class="g g2"><img src="img/tortinha-b.jpg" alt="Doce da Amo Esse Doce" loading="lazy"></div><div class="g g3"><img src="img/bandeja-b.jpg" alt="Doce da Amo Esse Doce" loading="lazy"></div><div class="g g4"><img src="img/copinho-b.jpg" alt="Doce da Amo Esse Doce" loading="lazy"></div><div class="g g5"><img src="img/caixa-b.jpg" alt="Doce da Amo Esse Doce" loading="lazy"></div></div></div></section>
+<section class="sec dk"><div class="w"><p class="k">Quem já pediu</p><h2 class="h2">Quem deu 5 estrelas</h2><div class="dp"><figure data-entra="sobe"><blockquote>Incrível! O sabor, a qualidade, sem contar a beleza desses doces. Dá pra sentir o cuidado e o amor que foram feitos em cada mordida! Amei demais e com certeza vou pedir novamente. Doces lindos e deliciosos. Eu e meus convidados amamos e com certeza vou pedir novamente. Recomendo!</blockquote><figcaption>Mainara C.<span>5 estrelas, no Google</span></figcaption></figure><figure data-entra="sobe"><blockquote>Sou cliente há algum tempo e posso dizer: essa doceria nunca decepciona!<br>Já pedi bolo e doces algumas vezes e sempre fico impressionada. Além de lindos eles são simplesmente deliciosos! Dá para perceber o carinho e a dedicação em cada detalhe.<br>Parabéns pelo trabalho incrível e por adoçar momentos especiais com tanto capricho!<br>Super recomendo para quem procura doces que encantam tanto os olhos quanto o paladar.</blockquote><figcaption>Roseane S.<span>5 estrelas, no Google</span></figcaption></figure><figure data-entra="sobe"><blockquote>Sempre presente nos momentos mais especiais da nossa vida! Os doces são de excelente qualidade, sempre impecáveis!!!</blockquote><figcaption>Juliane L.<span>5 estrelas, no Google</span></figcaption></figure></div></div></section>
+<section class="sec" id="pedido"><div class="w"><p class="k">Monte o pedido</p><h2 class="h2">Diga o que você quer, a gente responde</h2>
+<form data-pedido="5547996435946" data-oi="Oi, Amo Esse Doce! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais as opções e o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Caixa de doces finos" checked>Caixa de doces finos</label><label><input type="checkbox" value="Docinhos de bandeja">Docinhos de bandeja</label><label><input type="checkbox" value="Tortinhas de chocolate">Tortinhas de chocolate</label><label><input type="checkbox" value="Copinhos de frutas vermelhas">Copinhos de frutas vermelhas</label><label><input type="checkbox" value="Mesa de doces">Mesa de doces</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Amo Esse Doce! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5547996435946" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="sec dk"><div class="w"><p class="k">Dúvidas</p><h2 class="h2">Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha os doces no formulário acima e envie pelo WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Está logo abaixo, na seção de horário. Em caso de dúvida, chame no WhatsApp.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá sim: R. Santília Pures Rangel, 129, Ilha da Figueira, Jaraguá do Sul.</p></details></div></section>
+<section class="sec"><div class="w hr"><div><p class="k">Onde e quando</p><h2 class="h2">Venha provar</h2><address>R. Santília Pures Rangel, 129<br>Ilha da Figueira, Jaraguá do Sul - SC<br>CEP 89258-200</address><a data-btn class="btn" href="https://maps.google.com/?cid=156081361453938989" target="_blank" rel="noopener">Abrir no mapa</a></div>
+<ul><li><span>Segunda</span><span>10:00 às 18:30</span></li><li><span>Terça</span><span>10:00 às 18:30</span></li><li><span>Quarta</span><span>10:00 às 18:30</span></li><li><span>Quinta</span><span>confirme no WhatsApp</span></li><li><span>Sexta</span><span>10:00 às 18:30</span></li><li><span>Sábado</span><span>9:00 às 14:00</span></li><li><span>Domingo</span><span>9:00 às 11:30</span></li></ul></div></section>
+<footer><div class="w">Amo Esse Doce · Jaraguá do Sul - SC · WhatsApp (47) 99643-5946</div></footer>
+<div class="fx" id="fx"><a data-btn class="btn" href="https://wa.me/5547996435946?text=Oi%2C%20Amo%20Esse%20Doce%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
